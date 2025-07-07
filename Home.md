@@ -4,6 +4,8 @@ This wiki isn't done. At all, really.
 
 Ideally all noteworthy features will be documented to a useful-enough degree.
 
+`*` in the page name is just an ugly little notice that it's WIP so pay more attention to it.
+
 # Libraries
 
 Base Kit: https://sbox.game/fish/kit-base
