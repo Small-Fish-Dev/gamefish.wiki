@@ -1,4 +1,4 @@
-# Data Files
+## Data Files
 
 There's a `DataFile` component that lets you store any type of JSON-serializable data in a file and have it auto-save and load on start.
 
