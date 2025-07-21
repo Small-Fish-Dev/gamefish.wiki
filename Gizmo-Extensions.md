@@ -2,8 +2,8 @@ We have some convenient methods for quickly drawing depth-indicating gizmos usin
 
 ## `Component` Extension Methods
 - `this.DrawArrow( Vector3 from, Vector3 to, Color c, float? len = null, float? w = null, Transform? tWorld = null )`
-- `this.DrawArrow( in BBox box, Color c, Transform? tWorld = null )`
 - `this.DrawSphere( in float radius, in Vector3 center, Color c, Transform? tWorld = null )`
+- `this.DrawBox( in BBox box, Color c, Transform? tWorld = null )`
 
 ## Depth Indication
 Depth is indicated in these methods by rendering a shape with the specified color very transparently without depth testing(through walls), then again with depth testing using the full color.
