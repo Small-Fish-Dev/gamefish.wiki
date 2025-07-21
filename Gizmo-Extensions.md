@@ -8,7 +8,7 @@ You can specify only the shape's properties and color and it will(by default) re
 
 If you're calling it in `OnUpdate` and don't want it to show ingame then you can check the `this.InGame()` method. Triggers have a bool for this(`DebugGizmos`).
 
-If your render code is in `OnUpdate` and want it to show in the editor too then have your component inherit `Component.ExecuteInEditor`, but you want to make sure code meant only for play mode is prevented in the editor by checking `!this.InGame()`.
+If your render code is in `OnUpdate` and want it to show in the editor too then have your component inherit `Component.ExecuteInEditor`, but you want to make sure code meant only for play mode is prevented in the editor with `if ( !this.InGame() ) return;`.
 
 ## Depth Indication
 Depth is indicated in these methods by rendering a shape with the specified color very transparently without depth testing(through walls), then again with depth testing using the full color.
