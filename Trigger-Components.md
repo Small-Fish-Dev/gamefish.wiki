@@ -2,6 +2,7 @@ Our triggers have some features you're gonna like.
 
 ## Trigger
 `BaseTrigger`
+- Optional debug logging of filter-related things.
 - A unique-per-type gizmo color so you can quickly know which is which.
 - A `Collider` property that creates/manages types of colliders for you.
 - An editor handle icon you can click so the other generated collider won't get in your way.
@@ -12,7 +13,6 @@ Our triggers have some features you're gonna like.
 
 ## Filtered Trigger
 `FilterTrigger`
-- Optional debug logging of filter-related things.
 - Filter by the object's tags(include/exclude).
 - Required component filter with `FindMode` parameter property.
 - `PassesFilter` function for custom ActionGraph filtering(in case the other stuff isn't enough).
