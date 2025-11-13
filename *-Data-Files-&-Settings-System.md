@@ -2,7 +2,9 @@
 
 There's a `DataFile` component that lets you store any type of JSON-serializable data in a file and have it auto-save and load on start.
 
-It's not entirely done.. and it needs more testing. Whatever though.
+You can take a look at the `Settings` component for an example of how to implement your own data file, or inherit it directly.
+
+A data file can have a variable file path such as with the `SaveData` component. It uses your Steam ID and a custom profile name, though it requires you to specify that in a different component.
 
 ## Settings System
 
