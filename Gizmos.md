@@ -1,6 +1,6 @@
-We have some convenient methods for quickly drawing depth-indicating gizmos using any instance of a `Component`.
+We have some convenient methods for quickly drawing depth-indicating gizmos using any instance of a `Component` or `GameObject`.
 
-## `Component` Extension Methods
+## Extensions
 - `this.DrawArrow( Vector3 from, Vector3 to, Color c, float? len = null, float? w = null, Transform? tWorld = null )`
 - `this.DrawSphere( in float radius, in Vector3 center, Color c, Transform? tWorld = null )`
 - `this.DrawBox( in BBox box, Color c, Transform? tWorld = null )`
