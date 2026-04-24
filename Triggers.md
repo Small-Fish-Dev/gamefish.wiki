@@ -1,6 +1,6 @@
 Our triggers have some features you're gonna like.
 
-## Trigger
+## Base Trigger
 `BaseTrigger`
 - Optional debug logging of filter-related things.
 - A unique-per-type gizmo color so you can quickly know which is which.
