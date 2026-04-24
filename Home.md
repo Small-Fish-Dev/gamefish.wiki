@@ -6,6 +6,9 @@ Ideally all noteworthy features will be documented to a useful-enough degree.
 
 `*` in the page name is just an ugly little notice that it's WIP so pay more attention to it.
 
-# Libraries
+# Links
+Game:
+https://sbox.game/fish/gamefish
 
-Base Kit: https://sbox.game/fish/kit-base
+Library:
+https://sbox.game/fish/gamefish-kit
