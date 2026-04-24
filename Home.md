@@ -1,4 +1,4 @@
-# Work in Progress
+# Introduction
 
 This wiki isn't done. At all, really.
 
