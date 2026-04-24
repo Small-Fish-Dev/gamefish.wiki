@@ -1,6 +1,6 @@
 Our triggers have some features you're gonna like.
 
-## Base Trigger
+## Base
 `BaseTrigger`
 - Optional debug logging of filter-related things.
 - A unique-per-type gizmo color so you can quickly know which is which.
@@ -11,13 +11,13 @@ Our triggers have some features you're gonna like.
 - Callbacks are for the entire group of colliders, so you don't have to add set callback for each individual one.
 - More callbacks like `OnFirstEnter`/`OnEmptied` and `OnInsideUpdate`/`OnInsideFixedUpdate`.
 
-## Filtered Trigger
+## Filtered
 `FilterTrigger`
 - Filter by the object's tags(include/exclude).
 - Required component filter with `FindMode` parameter property.
 - `PassesFilter` function for custom ActionGraph filtering(in case the other stuff isn't enough).
 
-## Velocity Trigger
+## Velocity
 `VelocityTrigger` (filtered)
 - Adds linear velocity(momentum).
 - Adds angular velocity(torque).
@@ -25,7 +25,7 @@ Our triggers have some features you're gonna like.
 - Either can have its direction be absolute(no rotation) or relative to the trigger/object's rotation.
 - Drag(disabled by default) that lets you continuously slow the momentum/torque of objects inside.
 
-## Ladder Trigger
+## Ladder
 `LadderTrigger`
 - Always has the "ladder" tag.
 - Starts with a box collider that is conveniently sized for a ladder.
