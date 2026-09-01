@@ -1,5 +1,7 @@
 We have some convenient methods for quickly drawing various depth-indicating gizmos.
 
+TODO: finish and explain how easy `GizmoSettings` or w/e is to implement
+
 ## Extensions
 You can call these methods from a `Component`.
 
