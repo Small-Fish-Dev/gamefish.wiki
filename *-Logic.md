@@ -1,6 +1,6 @@
 We got some entities and shit that serve as more advanced replacements of classic Hammer I/O stuff.
 
-### Quick Entity List
+### Entities
 - Logic Trigger (AKA `trigger_multiple`)
 - Counter (AKA `math_counter`)
 - Math (performs operations on counters)
