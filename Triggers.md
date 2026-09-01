@@ -1,7 +1,7 @@
 Our triggers have some features you're gonna like.
 
 ## Base
-`BaseTrigger`
+`Trigger`
 - Optional debug logging of filter-related things.
 - A unique-per-type gizmo color so you can quickly know which is which.
 - A `Collider` property that creates/manages types of colliders for you.
